@@ -35,7 +35,7 @@ I operate with a hacker’s mindset to identify critical vulnerabilities and arc
 
 ### 📫 Connect with me
 
-  - **YouTube:** [Siber Kalem](https://www.google.com/search?q=https://www.youtube.com/%40SiberKalem)
+  - **YouTube:** [Siber Kalem](https://www.youtube.com/%40SiberKalem)
   - **Focus:** Offensive Research & Strategic Defense
 
 -----
