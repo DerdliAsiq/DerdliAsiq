@@ -1,43 +1,71 @@
-## Hi there, I'm Vigilante 👋
+# Hi, I'm Derdli Asiq
 
-**Cybersecurity Specialist | Offensive Security Researcher**
+**Cybersecurity student and developer from Azerbaijan.**
 
-I operate with a hacker’s mindset to identify critical vulnerabilities and architect resilient defenses. My focus lies at the intersection of penetration testing, strategic threat analysis, and neural-driven security systems.
+I study cybersecurity at [Holberton School](https://www.holbertonschool.com/) and computer science at [Ganja State University](https://gdu.edu.az/). My interests include offensive security, vulnerability research, Linux systems, network security, and practical security tooling.
 
------
+## What I work on
 
-### 🛡️ Active Operations
+- Building security tools and automation with Python
 
-  - **🔭 Currently working on:** **Aelsa-OmniVision** (Autonomous neural surveillance using YOLOv8) and scaling **Kiber Guard Akademiyası**.
-  - **🌱 Currently learning:** Advanced exploit development and network pivoting at Holberton School.
-  - **⚡ Philosophy:** "Analyze twice, execute once." Zero-fluff, high-precision security protocols.
-  - **💬 Ask me about:** Web Security (SSTI), Network Reconnaissance, and Linux Hardening.
+- Learning penetration testing and vulnerability research
 
------
+- Exploring Linux, networking, reverse engineering, and system hardening
 
-### 🛠️ Offensive Toolkit
+- Developing web applications and security-focused projects
 
-  * **Security Domains:** Penetration Testing, Vulnerability Research, Red Teaming.
-  * **Tools:** Nmap, Burp Suite, Metasploit, SQLmap, Wireshark.
-  * **AI Security:** Neural network integration for autonomous threat detection.
-  * **OS/Environment:** Terminal-centric workflow on Arch, Garuda, and Kali Linux.
-  * **Languages:** Python (Exploit Scripting), C, Bash.
+- Applying computer vision and AI to experimental projects
 
------
+## Technologies
 
-### 🎓 Strategic & Academic Background
+| Area | Tools and technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, C, Ruby, Bash, Rust |
+| Security | Nmap, Burp Suite, Metasploit, SQLmap, Wireshark |
+| Web | React, Vite, Node.js, Express, HTML, CSS |
+| Systems | Linux, Docker, Git, REST APIs |
+| Interests | Penetration testing, vulnerability research, network defense, reverse engineering |
 
-  * **Holberton School:** Specialized in Cybersecurity.
-  * **Ganja State University:** Computer Science (2024–2028).
-  * **Founder:** Kiber Guard Akademiyası (Cybersecurity & IT Training).
+## Selected projects
 
------
+- [HolbertonToolKIT](https://github.com/DerdliAsiq/HolbertonToolKIT) — Security automation and learning tools for cybersecurity studies.
 
-### 📫 Connect with me
+- [ZeroDay](https://github.com/DerdliAsiq/ZeroDay) — A website for the Ganja State University cybersecurity club.
 
-  - **YouTube:** [Siber Kalem](https://www.youtube.com/%40SiberKalem)
-  - **Focus:** Offensive Research & Strategic Defense
+- [DerdliSIEM](https://github.com/DerdliAsiq/DerdliSIEM) — A Python-based security monitoring project.
 
------
+- [Hacker-Hunter](https://github.com/DerdliAsiq/Hacker-Hunter) — A security-focused Python project.
 
-> **"A defense is only as strong as the attacker's perspective used to build it."**
+- [OmniVision](https://github.com/DerdliAsiq/OmniVision) — An experimental computer-vision and AI project.
+
+- [Holberton cybersecurity projects](https://github.com/DerdliAsiq/holbertonschool-cyber_security) — Coursework and practical cybersecurity exercises.
+
+## Currently learning
+
+- Secure web application development
+
+- Network reconnaissance and defense
+
+- Exploit development fundamentals
+
+- Reverse engineering
+
+- Secure API and Linux system design
+
+## Principles
+
+I build and test only in authorized environments. My goal is to understand how systems fail so they can be designed, configured, and defended more effectively.
+
+## Connect
+
+- Email: [berzamin55@gmail.com](mailto:berzamin55@gmail.com)
+
+- YouTube: [Siber Kalem](https://www.youtube.com/@SiberKalem)
+
+- Instagram: [@zeroday.gdu](https://www.instagram.com/zeroday.gdu)
+
+- GitHub: [@DerdliAsiq](https://github.com/DerdliAsiq)
+
+---
+
+> Learn continuously. Build responsibly. Secure what matters.
